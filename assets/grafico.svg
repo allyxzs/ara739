@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Bateria do dispositivo virtual ao longo do cenário">
+<rect width="880" height="460" fill="#14100d"/>
+<text x="70" y="34" font-family="monospace" font-size="19" fill="#ffd23f">ARA 739 · bateria do Aurora X1 no cenário de demonstração</text>
+<line x1="70" y1="380.0" x2="840" y2="380.0" stroke="#3a2f26" stroke-width="1"/>
+<text x="62 " y="384.0" font-family="monospace" font-size="12" fill="#c9b8a3" text-anchor="end">0%</text>
+<line x1="70" y1="300.0" x2="840" y2="300.0" stroke="#3a2f26" stroke-width="1"/>
+<text x="62 " y="304.0" font-family="monospace" font-size="12" fill="#c9b8a3" text-anchor="end">25%</text>
+<line x1="70" y1="220.0" x2="840" y2="220.0" stroke="#3a2f26" stroke-width="1"/>
+<text x="62 " y="224.0" font-family="monospace" font-size="12" fill="#c9b8a3" text-anchor="end">50%</text>
+<line x1="70" y1="140.0" x2="840" y2="140.0" stroke="#3a2f26" stroke-width="1"/>
+<text x="62 " y="144.0" font-family="monospace" font-size="12" fill="#c9b8a3" text-anchor="end">75%</text>
+<line x1="70" y1="60.0" x2="840" y2="60.0" stroke="#3a2f26" stroke-width="1"/>
+<text x="62 " y="64.0" font-family="monospace" font-size="12" fill="#c9b8a3" text-anchor="end">100%</text>
+<rect x="103.9" y="349.2" width="86.2" height="30.8" fill="#2ec4b6" opacity="0.75"/>
+<text x="147.0" y="343.2" font-family="monospace" font-size="12" fill="#f4ead9" text-anchor="middle">21 ms</text>
+<text x="147.0" y="400.0" font-family="monospace" font-size="11" fill="#c9b8a3" text-anchor="middle">120s</text>
+<text x="147.0" y="418.0" font-family="monospace" font-size="11" fill="#8f7f6d" text-anchor="middle">abrir o app no Wi-Fi</text>
+<rect x="257.9" y="347.7" width="86.2" height="32.3" fill="#2ec4b6" opacity="0.75"/>
+<text x="301.0" y="341.7" font-family="monospace" font-size="12" fill="#f4ead9" text-anchor="middle">22 ms</text>
+<text x="301.0" y="400.0" font-family="monospace" font-size="11" fill="#c9b8a3" text-anchor="middle">420s</text>
+<text x="301.0" y="418.0" font-family="monospace" font-size="11" fill="#8f7f6d" text-anchor="middle">vídeo em paisagem</text>
+<rect x="411.9" y="280.7" width="86.2" height="99.3" fill="#ff8c42" opacity="0.75"/>
+<text x="455.0" y="274.7" font-family="monospace" font-size="12" fill="#f4ead9" text-anchor="middle">68 ms</text>
+<text x="455.0" y="400.0" font-family="monospace" font-size="11" fill="#c9b8a3" text-anchor="middle">660s</text>
+<text x="455.0" y="418.0" font-family="monospace" font-size="11" fill="#8f7f6d" text-anchor="middle">sair de casa no 4G</text>
+<text x="609.0" y="372.0" font-family="monospace" font-size="12" fill="#e63946" text-anchor="middle">offline</text>
+<text x="609.0" y="400.0" font-family="monospace" font-size="11" fill="#c9b8a3" text-anchor="middle">840s</text>
+<text x="609.0" y="418.0" font-family="monospace" font-size="11" fill="#8f7f6d" text-anchor="middle">metrô sem sinal</text>
+<rect x="719.9" y="224.5" width="86.2" height="155.5" fill="#ff8c42" opacity="0.75"/>
+<text x="763.0" y="218.5" font-family="monospace" font-size="12" fill="#f4ead9" text-anchor="middle">106 ms</text>
+<text x="763.0" y="400.0" font-family="monospace" font-size="11" fill="#c9b8a3" text-anchor="middle">1260s</text>
+<text x="763.0" y="418.0" font-family="monospace" font-size="11" fill="#8f7f6d" text-anchor="middle">jogo pesado no 4G</text>
+<polyline points="70.0,85.6 143.3,86.3 326.7,88.6 473.3,90.8 583.3,91.5 840.0,96.4" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="143.3" cy="86.3" r="4.5" fill="#14100d" stroke="#ffd23f" stroke-width="2.5"/>
+<circle cx="326.7" cy="88.6" r="4.5" fill="#14100d" stroke="#ffd23f" stroke-width="2.5"/>
+<circle cx="473.3" cy="90.8" r="4.5" fill="#14100d" stroke="#ffd23f" stroke-width="2.5"/>
+<circle cx="583.3" cy="91.5" r="4.5" fill="#14100d" stroke="#ffd23f" stroke-width="2.5"/>
+<circle cx="840.0" cy="96.4" r="4.5" fill="#14100d" stroke="#ffd23f" stroke-width="2.5"/>
+<text x="70" y="448" font-family="monospace" font-size="12" fill="#8f7f6d">linha amarela: bateria (%) · barras: latência por passo (verde Wi-Fi, laranja 4G) · semente 739 · determinístico</text>
+</svg>

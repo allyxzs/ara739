@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 739 — gabinete de fliperama com um celular virtual na tela">
+  <rect x="34" y="10" width="172" height="220" rx="18" fill="#7c2424" stroke="#2b0d0d" stroke-width="6"/>
+  <rect x="34" y="10" width="172" height="46" rx="18" fill="#ffd23f"/>
+  <rect x="34" y="40" width="172" height="16" fill="#ffd23f"/>
+  <circle cx="58" cy="26" r="5" fill="#fff7d6"/>
+  <circle cx="92" cy="26" r="5" fill="#c98a1b"/>
+  <circle cx="126" cy="26" r="5" fill="#fff7d6"/>
+  <circle cx="160" cy="26" r="5" fill="#c98a1b"/>
+  <circle cx="190" cy="26" r="5" fill="#fff7d6"/>
+  <text x="120" y="50" font-family="monospace" font-size="21" font-weight="bold" fill="#7c1414" text-anchor="middle">ARA 739</text>
+  <rect x="56" y="68" width="128" height="96" rx="14" fill="#0b1f16" stroke="#17120e" stroke-width="5"/>
+  <rect x="104" y="80" width="32" height="62" rx="6" fill="#10291b" stroke="#9dffc4" stroke-width="2.5"/>
+  <rect x="109" y="128" width="22" height="7" rx="2" fill="none" stroke="#9dffc4" stroke-width="1.6"/>
+  <rect x="110.5" y="129.5" width="15" height="4" fill="#57e389"/>
+  <text x="120" y="102" font-family="monospace" font-size="11" fill="#9dffc4" text-anchor="middle">87%</text>
+  <rect x="48" y="176" width="144" height="42" rx="9" fill="#2a1e13" stroke="#171008" stroke-width="3"/>
+  <line x1="78" y1="196" x2="78" y2="212" stroke="#bebebe" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="78" cy="192" r="11" fill="#d92b1f" stroke="#7c0f08" stroke-width="2.5"/>
+  <circle cx="74" cy="188" r="3.5" fill="#ff9a8a"/>
+  <circle cx="118" cy="198" r="12" fill="#1f6fd9" stroke="#000" stroke-width="2.5"/>
+  <circle cx="150" cy="198" r="12" fill="#1fae54" stroke="#000" stroke-width="2.5"/>
+  <rect x="172" y="184" width="14" height="28" rx="3" fill="#aab0b6" stroke="#4c5257" stroke-width="2"/>
+  <rect x="177" y="190" width="4" height="14" rx="2" fill="#14161a"/>
+</svg>
