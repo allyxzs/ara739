@@ -1,0 +1,18 @@
+[package]
+name = "ara739"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 739 Emulador de Dispositivos — celulares e tablets virtuais para testar sem hardware, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara739"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara739"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false

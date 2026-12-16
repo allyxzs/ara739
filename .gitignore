@@ -1,0 +1,4 @@
+/target/
+.grafico-check.svg
+__pycache__/
+*.pyc
